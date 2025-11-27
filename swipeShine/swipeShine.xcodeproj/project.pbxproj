@@ -30,11 +30,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		590228D92ECEF4C20039A011 /* swipeShine */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = swipeShine;
-			sourceTree = "<group>";
-		};
 		590228EC2ECEF4C30039A011 /* swipeShineTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = swipeShineTests;
@@ -43,6 +38,11 @@
 		590228F62ECEF4C30039A011 /* swipeShineUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = swipeShineUITests;
+			sourceTree = "<group>";
+		};
+		59B287732ED8E52900CDA07D /* swipeShine */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = swipeShine;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,7 +75,7 @@
 		590228CE2ECEF4C20039A011 = {
 			isa = PBXGroup;
 			children = (
-				590228D92ECEF4C20039A011 /* swipeShine */,
+				59B287732ED8E52900CDA07D /* swipeShine */,
 				590228EC2ECEF4C30039A011 /* swipeShineTests */,
 				590228F62ECEF4C30039A011 /* swipeShineUITests */,
 				590228D82ECEF4C20039A011 /* Products */,
@@ -108,7 +108,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				590228D92ECEF4C20039A011 /* swipeShine */,
+				59B287732ED8E52900CDA07D /* swipeShine */,
 			);
 			name = swipeShine;
 			packageProductDependencies = (

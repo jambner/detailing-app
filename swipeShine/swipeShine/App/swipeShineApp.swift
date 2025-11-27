@@ -2,7 +2,7 @@
 //  swipeShineApp.swift
 //  swipeShine
 //
-//  Created by jambo on 11/20/25.
+//  Created by Ramon Martinez on 11/20/25.
 //
 
 import SwiftUI
